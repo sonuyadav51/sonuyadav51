@@ -17,17 +17,17 @@ In production I build controlled AI agents on direct model APIs: tool calling, R
 and prompt caching. A person is always in the loop: nothing that changes data, spends money or
 contacts a customer happens without an OK.
 
-## Building in the open
+## Open source, Claude Code ready
 
-The tooling and notes I use every day, all free:
+Every code repo below ships with its own `CLAUDE.md`, skills, a reviewer agent and safety hooks. Open it in Claude Code and just ask: "add a tool for my orders API", "build the approval page", "deploy it".
 
-- **[Claude Code skills](https://github.com/sonuyadav51/claude-code-skills)**: 21 free skills for Shopify developers, software developers, AI engineers, marketers, SEO and students ([browse them](https://sonuyadav.in/skills/))
-- **[Claude Code agents](https://github.com/sonuyadav51/claude-code-agents)**: 12 subagents, safety hooks that block force pushes and secret leaks, and CLAUDE.md templates
-- **[LLM engineering playbook](https://github.com/sonuyadav51/llm-engineering-playbook)**: 10 chapters on what works in production (prompts, tool calling, RAG, evals, cost, safety, observability, model migrations, MCP), with runnable examples ([read online](https://sonuyadav.in/playbook/))
-- **[MCP server starter](https://github.com/sonuyadav51/mcp-server-starter)**: a production-minded TypeScript template for MCP servers: job-shaped tools, preview-then-confirm writes, API keys, rate limits, tests and Docker
+- **[laravel-ai-agent](https://github.com/sonuyadav51/laravel-ai-agent)**: controlled AI agents for Laravel. Tool calling with Claude or OpenAI, human approval for risky actions, limits and run logs. `composer require sonuyadav/laravel-ai-agent`. Claude Code ready, with a plugin for your app.
+- **[mcp-server-starter](https://github.com/sonuyadav51/mcp-server-starter)**: a production-minded TypeScript template for MCP servers: job-shaped tools, preview-then-confirm writes, API keys, rate limits, tests and Docker. Claude Code ready.
+- **[claude-code-skills](https://github.com/sonuyadav51/claude-code-skills)**: 22 skills for Shopify developers, developers, AI engineers, marketers, SEO and students ([browse](https://sonuyadav.in/skills/)).
+- **[claude-code-agents](https://github.com/sonuyadav51/claude-code-agents)**: 12 subagents, safety hooks that block force pushes and secret leaks, and CLAUDE.md templates.
+- **[LLM engineering playbook](https://github.com/sonuyadav51/llm-engineering-playbook)**: 10 chapters on what works in production, with runnable examples ([read online](https://sonuyadav.in/playbook/)).
 
-Articles and services: [sonuyadav.in](https://sonuyadav.in)
-
+Articles and Shopify guides: [sonuyadav.in](https://sonuyadav.in)
 
 ## Stack
 
