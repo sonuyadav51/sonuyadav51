@@ -20,9 +20,11 @@ prompt caching and a human approval step for risky actions.
 
 I'm publishing the tooling and notes I use every day. First up:
 
-- **Claude Code skills**: tested skills for code review, migrations, release notes, Laravel and Shopify work
+- **[Claude Code skills](https://github.com/sonuyadav51/claude-code-skills)**: 21 free skills for Shopify developers, software developers, AI engineers, marketers, SEO and students ([browse them](https://sonuyadav.in/skills/))
 - **Claude Code agents**: subagents, hooks and CLAUDE.md templates for real projects
 - **LLM engineering playbook**: what works in production, from tool calling to evals and cost
+
+Articles and services: [sonuyadav.in](https://sonuyadav.in)
 
 Older work: [theme.js](https://github.com/sonuyadav51/theme.js), add multiple colour themes to any website in a few lines.
 
