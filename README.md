@@ -19,11 +19,11 @@ contacts a customer happens without an OK.
 
 ## Building in the open
 
-I'm publishing the tooling and notes I use every day. First up:
+The tooling and notes I use every day, all free:
 
 - **[Claude Code skills](https://github.com/sonuyadav51/claude-code-skills)**: 21 free skills for Shopify developers, software developers, AI engineers, marketers, SEO and students ([browse them](https://sonuyadav.in/skills/))
 - **[Claude Code agents](https://github.com/sonuyadav51/claude-code-agents)**: 12 subagents, safety hooks that block force pushes and secret leaks, and CLAUDE.md templates
-- **LLM engineering playbook**: what works in production, from tool calling to evals and cost
+- **[LLM engineering playbook](https://github.com/sonuyadav51/llm-engineering-playbook)**: 10 chapters on what works in production (prompts, tool calling, RAG, evals, cost, safety, observability, model migrations, MCP), with runnable examples ([read online](https://sonuyadav.in/playbook/))
 
 Articles and services: [sonuyadav.in](https://sonuyadav.in)
 
