@@ -1,37 +1,39 @@
-# Hello, I'm Sonu 👋
+# Hi, I'm Sonu Yadav
 
-## About Me
+Engineering lead in Gurugram, India. I build AI agents, MCP servers and developer tooling,
+and I ship them to production.
 
-I'm a Software Engineer with a passion for crafting seamless digital experiences. My expertise spans a wide array of technologies, enabling me to create tailored solutions across various platforms.
+## What I do
 
-### What I Do
+- **Lead a 15-person team at [Brainstorm Force](https://github.com/brainstormforce)** (engineers, QA and marketers) across four SaaS products: OttoKit, SureContact, SureMail and Sigmize.
+- **Led the AI work on OttoKit**, an automation platform with 1,600+ app integrations: AI agents, and an MCP server that builds workflows straight from Claude or ChatGPT.
+- **Built SureContact from scratch**, an AI-led email marketing and CRM platform with its own sending service. Also on the founding teams of SureMail (200,000+ active installs) and Sigmize (A/B testing, heatmaps, session replay).
+- **5+ years building Shopify apps and integrations**: Admin GraphQL, billing, webhooks, theme app extensions, Polaris and Liquid.
 
-- **Shopify Customization:** Delving deep into Shopify's intricacies, I specialize in customizing themes using Liquid, JavaScript, HTML, and CSS. I go beyond the platform's native capabilities, crafting unique solutions and implementing advanced functionalities that amplify user experiences.
+## How I work with AI
 
-- **WordPress Wizardry:** In the realm of WordPress, I focus on crafting themes and plugins. Each project receives a unique touch, ensuring functionality that resonates with the project's core objectives.
+I use Claude Code every day, with skills, subagents and hooks shaping how I plan, build and review.
+In production I build agents on direct model APIs: tool calling, RAG with pgvector, evals,
+prompt caching and a human approval step for risky actions.
 
-- **Google Scripts Magician:** My proficiency in Google Scripts allows me to create impactful add-ons for Google products, providing enhanced functionalities that optimize workflows.
+## Building in the open
 
-- **Tech Stack Mastery:** Proficient in Laravel, MySQL, ReactJS, and NextJS, I excel in creating seamless integrations and automations across diverse APIs like WhatsApp, Google Sheets, Instagram, Gmail, and more.
+I'm publishing the tooling and notes I use every day. First up:
 
-### My Approach
+- **Claude Code skills**: tested skills for code review, migrations, release notes, Laravel and Shopify work
+- **Claude Code agents**: subagents, hooks and CLAUDE.md templates for real projects
+- **LLM engineering playbook**: what works in production, from tool calling to evals and cost
 
-I thrive in merging technical proficiency with creative finesse. Enhancing user experiences through intricate design modifications is where my passion lies. Crafting personalized tools, whether public or private apps, to streamline operations and boost audience engagement is what keeps me going.
+Older work: [theme.js](https://github.com/sonuyadav51/theme.js), add multiple colour themes to any website in a few lines.
 
-### Let's Collaborate
+## Stack
 
-If you're seeking innovative solutions or looking to optimize your digital presence, let's collaborate and turn visions into realities.
+**AI:** Claude and OpenAI APIs, MCP, Claude Code, tool calling, RAG, evals<br>
+**Backend:** Laravel / PHP 8, Node.js, TypeScript, PostgreSQL + pgvector, MySQL, Redis queues<br>
+**Frontend:** React, Next.js, Polaris<br>
+**Commerce:** Shopify apps, Admin GraphQL, Liquid, WordPress<br>
+**Infra:** Linux, Docker, GitHub Actions, Cloudflare, AWS SES
 
-Connect with me:
-- [LinkedIn](https://www.linkedin.com/in/sonuyadav51/)
-- [Website](https://sonuyadav.in)
-- [Email](mailto:hello@sonuyadav.in)
+## Contact
 
-Let's create something exceptional together!
-
-
-<!---
-sonuyadav51/sonuyadav51 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-
+[LinkedIn](https://www.linkedin.com/in/sonuyadav51/) · [Website](https://sonuyadav.in) · [Email](mailto:sonukyadav2510@gmail.com)
