@@ -28,7 +28,6 @@ The tooling and notes I use every day, all free:
 
 Articles and services: [sonuyadav.in](https://sonuyadav.in)
 
-Older work: [theme.js](https://github.com/sonuyadav51/theme.js), add multiple colour themes to any website in a few lines.
 
 ## Stack
 
