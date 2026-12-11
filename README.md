@@ -5,16 +5,17 @@ and I ship them to production.
 
 ## What I do
 
-- **Lead a 15-person team at [Brainstorm Force](https://github.com/brainstormforce)** (engineers, QA and marketers) across four SaaS products: OttoKit, SureContact, SureMail and Sigmize.
-- **Led the AI work on OttoKit**, an automation platform with 1,600+ app integrations: AI agents, and an MCP server that builds workflows straight from Claude or ChatGPT.
+- **Lead four SaaS products at [Brainstorm Force](https://github.com/brainstormforce)**: OttoKit, SureContact, SureMail and Sigmize, with nearly 300,000 active installs between them.
+- **Led the AI work on OttoKit**, an automation platform with 1,600+ app integrations and 80,000+ active installs: AI agents, and an MCP server that builds workflows straight from Claude or ChatGPT.
 - **Built SureContact from scratch**, an AI-led email marketing and CRM platform with its own sending service. Also on the founding teams of SureMail (200,000+ active installs) and Sigmize (A/B testing, heatmaps, session replay).
-- **5+ years building Shopify apps and integrations**: Admin GraphQL, billing, webhooks, theme app extensions, Polaris and Liquid.
+- **5+ years building Shopify apps, automations and integrations**: Admin GraphQL, billing, webhooks, theme app extensions, Polaris and Liquid.
 
 ## How I work with AI
 
 I use Claude Code every day, with skills, subagents and hooks shaping how I plan, build and review.
-In production I build agents on direct model APIs: tool calling, RAG with pgvector, evals,
-prompt caching and a human approval step for risky actions.
+In production I build controlled AI agents on direct model APIs: tool calling, RAG with pgvector, evals
+and prompt caching. A person is always in the loop: nothing that changes data, spends money or
+contacts a customer happens without an OK.
 
 ## Building in the open
 
