@@ -22,7 +22,7 @@ contacts a customer happens without an OK.
 I'm publishing the tooling and notes I use every day. First up:
 
 - **[Claude Code skills](https://github.com/sonuyadav51/claude-code-skills)**: 21 free skills for Shopify developers, software developers, AI engineers, marketers, SEO and students ([browse them](https://sonuyadav.in/skills/))
-- **Claude Code agents**: subagents, hooks and CLAUDE.md templates for real projects
+- **[Claude Code agents](https://github.com/sonuyadav51/claude-code-agents)**: 12 subagents, safety hooks that block force pushes and secret leaks, and CLAUDE.md templates
 - **LLM engineering playbook**: what works in production, from tool calling to evals and cost
 
 Articles and services: [sonuyadav.in](https://sonuyadav.in)
