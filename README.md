@@ -24,11 +24,11 @@ Every code repo below ships with its own `CLAUDE.md`, skills, a reviewer agent a
 - **[laravel-ai-agent](https://github.com/sonuyadav51/laravel-ai-agent)**: controlled AI agents for Laravel. Tool calling with Claude or OpenAI, human approval for risky actions, limits and run logs. `composer require sonuyadav/laravel-ai-agent`. Claude Code ready, with a plugin for your app.
 - **[shopify-laravel-starter](https://github.com/sonuyadav51/shopify-laravel-starter)**: an embedded Shopify app on Laravel 13 and Shopify's official PHP package: token exchange, webhooks with privacy compliance, App Pricing, Polaris App Home and tests. Claude Code ready.
 - **[mcp-server-starter](https://github.com/sonuyadav51/mcp-server-starter)**: a production-minded TypeScript template for MCP servers: job-shaped tools, preview-then-confirm writes, API keys, rate limits, tests and Docker. Claude Code ready.
-- **[claude-code-skills](https://github.com/sonuyadav51/claude-code-skills)**: 22 skills for Shopify developers, developers, AI engineers, marketers, SEO and students ([browse](https://sonuyadav.in/skills/)).
-- **[claude-code-agents](https://github.com/sonuyadav51/claude-code-agents)**: 12 subagents, safety hooks that block force pushes and secret leaks, and CLAUDE.md templates.
+- **[claude-code-skills](https://github.com/sonuyadav51/claude-code-skills)**: 22 skills for Shopify developers, developers, AI engineers, marketers, SEO and students, also for Codex and Gemini CLI ([browse](https://sonuyadav.in/skills/)). Claude Code ready.
+- **[claude-code-agents](https://github.com/sonuyadav51/claude-code-agents)**: 12 subagents, safety hooks that block force pushes and secret leaks, and CLAUDE.md templates ([browse](https://sonuyadav.in/agents/)). Claude Code ready.
 - **[LLM engineering playbook](https://github.com/sonuyadav51/llm-engineering-playbook)**: 10 chapters on what works in production, with runnable examples ([read online](https://sonuyadav.in/playbook/)).
 
-Articles and Shopify guides: [sonuyadav.in](https://sonuyadav.in)
+Articles, Shopify guides and every project explained: [sonuyadav.in](https://sonuyadav.in) ([open source](https://sonuyadav.in/open-source/))
 
 ## Stack
 
