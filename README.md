@@ -40,4 +40,4 @@ Articles, Shopify guides and every project explained: [sonuyadav.in](https://son
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/sonuyadav51/) · [Website](https://sonuyadav.in) · [Email](mailto:sonukyadav2510@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/sonuyadav51/) · [YouTube](https://www.youtube.com/@Sonukyadav51) · [Website](https://sonuyadav.in) · [Email](mailto:sonukyadav2510@gmail.com)
